@@ -1,0 +1,40 @@
+:root{--bg:#1b1f2a;--panel:#262c3b;--line:#384157;--text:#f2f2f2;--muted:#a9b2c3;--accent:#ee4035;--ok:#3ecf8e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,sans-serif;padding:0 16px 40px;max-width:1100px;margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0 10px;flex-wrap:wrap}
+h1{margin:0;font-size:1.6rem}
+h1::before{content:"";display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:10px;vertical-align:-2px;background:linear-gradient(var(--accent) 0 42%,#111 42% 58%,#fff 58%);border:2px solid #111;box-shadow:0 0 0 1px #fff}
+#status{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+button{font:inherit;cursor:pointer}
+#sync{background:var(--accent);color:#fff;border:0;padding:10px 18px;font-weight:600;border-radius:6px;min-height:44px}
+#sync:hover{filter:brightness(1.1)}
+#sync:disabled{opacity:.6;cursor:wait}
+.banner{padding:10px 14px;margin:6px 0 12px;border-left:4px solid var(--ok);background:var(--panel);border-radius:4px}
+.banner.error{border-color:var(--accent)}
+.filters{display:flex;gap:10px;margin:8px 0 16px;flex-wrap:wrap}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:9px 12px;font:inherit;border-radius:6px;min-width:0;flex:1 1 160px;min-height:44px}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+main{display:flex;gap:20px;align-items:flex-start}
+.grid{flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);padding:12px 8px;text-align:center;cursor:pointer;color:inherit;font:inherit;border-radius:8px}
+.card:hover,.card.active{border-color:var(--accent)}
+.avatar{width:80px;height:80px;object-fit:contain;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700;border-radius:50%;background:#323a4e;color:var(--accent)}
+img.avatar{background:none;border-radius:0}
+.card .num{color:var(--muted);font-size:.8rem}
+.card .name{font-weight:600;text-transform:capitalize}
+.chips{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:.75rem;padding:1px 8px;border-radius:10px;color:#111;text-transform:capitalize;background:#aab;font-weight:600}
+.empty{grid-column:1/-1;color:var(--muted);padding:40px 0;text-align:center}
+.detail{width:340px;max-width:100%;background:var(--panel);border:1px solid var(--line);padding:18px;position:sticky;top:12px;border-radius:8px}
+#close{float:right;background:none;border:0;color:var(--muted);font-size:1.8rem;line-height:1;min-width:44px;min-height:44px}
+.detail h2{margin:0;text-transform:capitalize}
+.detail .meta{color:var(--muted);font-size:.9rem;margin:2px 0 8px}
+.detail .hero{display:block;width:160px;height:160px;object-fit:contain;margin:0 auto}
+.detail h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:14px 0 6px}
+.ability{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:6px 0;text-transform:capitalize}
+.ability small{color:var(--muted);text-transform:none}
+.stat{display:grid;grid-template-columns:86px 36px 1fr;gap:8px;align-items:center;font-size:.85rem;margin:4px 0}
+.stat .bar{height:8px;background:#323a4e;border-radius:4px;overflow:hidden}
+.stat .fill{display:block;height:100%;background:var(--ok)}
+.type-normal{background:#a8a878}.type-fire{background:#f08030}.type-water{background:#6890f0}.type-electric{background:#f8d030}.type-grass{background:#78c850}.type-ice{background:#98d8d8}.type-fighting{background:#c03028;color:#fff}.type-poison{background:#a040a0;color:#fff}.type-ground{background:#e0c068}.type-flying{background:#a890f0}.type-psychic{background:#f85888}.type-bug{background:#a8b820}.type-rock{background:#b8a038}.type-ghost{background:#705898;color:#fff}.type-dragon{background:#7038f8;color:#fff}.type-dark{background:#705848;color:#fff}.type-steel{background:#b8b8d0}.type-fairy{background:#ee99ac}
+@media(max-width:760px){main{flex-direction:column;align-items:stretch}.detail{width:100%;position:static}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}

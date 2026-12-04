@@ -1,0 +1,777 @@
+{
+ "pokemon": [
+  {
+   "id": 1,
+   "name": "bulbasaur",
+   "height": 7,
+   "weight": 69,
+   "base_experience": 64,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "grass",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "type": {
+      "name": "poison",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "overgrow",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": true,
+     "ability": {
+      "name": "chlorophyll",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 45,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 49,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 49,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 45,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 4,
+   "name": "charmander",
+   "height": 6,
+   "weight": 85,
+   "base_experience": 62,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "fire",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "blaze",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": true,
+     "ability": {
+      "name": "solar-power",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 39,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 52,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 43,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 60,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 50,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 7,
+   "name": "squirtle",
+   "height": 5,
+   "weight": 90,
+   "base_experience": 63,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "water",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "torrent",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": true,
+     "ability": {
+      "name": "rain-dish",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 44,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 48,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 50,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 64,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 43,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 25,
+   "name": "pikachu",
+   "height": 4,
+   "weight": 60,
+   "base_experience": 112,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "electric",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "static",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": true,
+     "ability": {
+      "name": "lightning-rod",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 35,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 55,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 40,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 50,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 50,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 90,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 39,
+   "name": "jigglypuff",
+   "height": 5,
+   "weight": 55,
+   "base_experience": 95,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "normal",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "type": {
+      "name": "fairy",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "cute-charm",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": false,
+     "ability": {
+      "name": "competitive",
+      "url": ""
+     }
+    },
+    {
+     "slot": 3,
+     "is_hidden": true,
+     "ability": {
+      "name": "friend-guard",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 115,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 45,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 20,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 45,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 25,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 20,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 94,
+   "name": "gengar",
+   "height": 15,
+   "weight": 405,
+   "base_experience": 250,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "ghost",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "type": {
+      "name": "poison",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "cursed-body",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 60,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 60,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 130,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 75,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 110,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 133,
+   "name": "eevee",
+   "height": 3,
+   "weight": 65,
+   "base_experience": 65,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "normal",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "run-away",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": false,
+     "ability": {
+      "name": "adaptability",
+      "url": ""
+     }
+    },
+    {
+     "slot": 3,
+     "is_hidden": true,
+     "ability": {
+      "name": "anticipation",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 55,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 55,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 50,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 45,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 55,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+     }
+    }
+   }
+  },
+  {
+   "id": 143,
+   "name": "snorlax",
+   "height": 21,
+   "weight": 4600,
+   "base_experience": 189,
+   "types": [
+    {
+     "slot": 1,
+     "type": {
+      "name": "normal",
+      "url": ""
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "slot": 1,
+     "is_hidden": false,
+     "ability": {
+      "name": "immunity",
+      "url": ""
+     }
+    },
+    {
+     "slot": 2,
+     "is_hidden": false,
+     "ability": {
+      "name": "thick-fat",
+      "url": ""
+     }
+    },
+    {
+     "slot": 3,
+     "is_hidden": true,
+     "ability": {
+      "name": "gluttony",
+      "url": ""
+     }
+    }
+   ],
+   "stats": [
+    {
+     "base_stat": 160,
+     "effort": 0,
+     "stat": {
+      "name": "hp",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 110,
+     "effort": 0,
+     "stat": {
+      "name": "attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 65,
+     "effort": 0,
+     "stat": {
+      "name": "special-attack",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 110,
+     "effort": 0,
+     "stat": {
+      "name": "special-defense",
+      "url": ""
+     }
+    },
+    {
+     "base_stat": 30,
+     "effort": 0,
+     "stat": {
+      "name": "speed",
+      "url": ""
+     }
+    }
+   ],
+   "sprites": {
+    "front_default": null,
+    "other": {
+     "official-artwork": {
+      "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+     }
+    }
+   }
+  }
+ ]
+}
