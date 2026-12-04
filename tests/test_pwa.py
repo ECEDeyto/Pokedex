@@ -331,6 +331,8 @@ class PhoneTests(BrowserCase):
         self.page.click(".card >> text=gengar")
         self.page.wait_for_selector("#detail:not([hidden])")
         self.assertLessEqual(self.page.evaluate("() => document.documentElement.scrollWidth"), 390)
+        top = self.page.evaluate("() => document.querySelector('#detail').getBoundingClientRect().top")
+        self.assertEqual(top, 0, "detail must open on screen, not below the list")
         for selector in ["#sync", "#search", "#type", ".card", "#close"]:
             height = self.page.evaluate("(s) => document.querySelector(s).getBoundingClientRect().height", selector)
             self.assertGreaterEqual(height, 44, selector)
