@@ -202,6 +202,19 @@ class SyncTests(BrowserCase):
         self.assertEqual((after["pokemon"], after["last_saved"], after["last_skipped"]), (8, 8, 3))
         self.assertIsNotNone(after["last_sync"])
 
+    def test_TC28_failed_local_save_is_logged_and_old_data_is_kept(self):
+        self.sync()
+        result = self.js("""async () => {
+            const broken = Object.assign({}, window.s, {saveMany: async () => { throw new Error("storage full"); }});
+            let message = null;
+            try { await (await import('/js/sync.js')).syncAll({store: broken, refresh: true}); }
+            catch (e) { message = e.message; }
+            const log = await window.s.log();
+            return {message, last: log[log.length - 1], stored: (await window.s.list()).length}; }""")
+        self.assertEqual(result["message"], "storage full")
+        self.assertEqual((result["last"]["status"], result["last"]["message"]), ("failed", "storage full"))
+        self.assertEqual(result["stored"], 8)
+
 
 class QueryTests(BrowserCase):
     def setUp(self):

@@ -91,6 +91,11 @@ export function openStore(dbName = "pokedex-hub", idb = globalThis.indexedDB) {
       return [...counts].sort((a, b) => a[0].localeCompare(b[0])).map(([type, count]) => ({ type, count }));
     },
 
+    /** Every sync attempt, oldest first (used by the status line and the tests). */
+    async log() {
+      return getAll("sync_log");
+    },
+
     async status() {
       const pokemon = (await getAll("pokemon")).length;
       const ok = (await getAll("sync_log")).filter((e) => e.status === "ok");

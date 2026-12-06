@@ -3,7 +3,7 @@
 Machine Experiment No. 8 (INTE 301) - Bartolome and Deyto.
 
 Joins three systems: the public REST API https://pokeapi.co, a database stored on the device (IndexedDB), and a phone-friendly web app.
-Plain HTML, CSS and JavaScript. No server, no libraries, no build step.
+Plain HTML, CSS and JavaScript. No backend server, no libraries, no build step.
 
 ## Put it online (GitHub Pages) so the phone can open it by link
 1. Open your GitHub repository that serves your site (the one behind ecedeyto.github.io/Web-Development).
@@ -22,7 +22,7 @@ In this folder run `python3 -m http.server 8000` (on Windows: the full path to p
 ## Test
 Needs Python with Playwright and Chromium installed:
     python3 -m unittest tests.test_pwa -v
-(27 test cases; PokeAPI is replaced by a stand-in, so no internet is needed.)
+(28 test cases; PokeAPI is replaced by a stand-in, so no internet is needed.)
 
 ## Files
 index.html, style.css - page and styles
